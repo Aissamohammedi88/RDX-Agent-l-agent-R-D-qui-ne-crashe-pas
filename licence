@@ -1,0 +1,46 @@
+================================================================================CONTRAT DE LICENCE COMMERCIALE — NEXUS-RDAGENT (ÉDITION "CAPO DI TUTTI CAPI")
+Concédant : Aissa Mohammedi ("Le Parrain")
+Preneur de licence : Microsoft Corporation ("La Famille Cliente")
+Objet : Licence d'exploitation commerciale de l'agent Nexus-RDAgent
+================================================================================
+
+PRÉAMBULE — SOYONS CLAIRS DÈS LE DÉBUT
+Écoute-moi bien. J'ai posé un million de tokens de sueur, d'architecture et de
+caractères sur la table. Ça n'a rien d'une œuvre de charité et ce n'est
+certainement pas un cadeau pour faire joli dans un dépôt GitHub. Si ce
+logiciel tourne sur vos serveurs, dans vos pipelines ou devant vos clients,
+le respect passe par la caisse.
+
+ARTICLE 1 — CE QUE JE VOUS DONNE (ET CE QUE JE GARDE)
+Contre paiement intégral, je vous accorde le droit d'exécuter Nexus-RDAgent
+dans vos environnements autorisés. Je reste le seul propriétaire du code
+source, des poids, des protocoles et de l'âme du système. Vous achetez un
+droit de passage, pas le territoire.
+
+ARTICLE 2 — LA FACTURE ("RIEN N'EST GRATUIT")
+Toute mise en production, intégration Azure, déploiement interne ou
+revente sans accord écrit signé et virement confirmé est strictement interdit.
+Le tarif de base est non négociable après signature : on ne discute pas le
+prix une fois que la marchandise est déjà dans le camion.
+
+ARTICLE 3 — INTERDICTIONS ABSOLUES
+Il vous est formellement interdit de :
+1. Redistribuer, sous-licencier ou "ouvrir" le code en mode open source.
+2. Faire de la rétro-ingénierie pour copier mes routines et faire comme si
+vous l'aviez inventé.
+3. Utiliser ce million de tokens pour entraîner vos propres modèles sans
+rallonger la mise.
+
+ARTICLE 4 — AUDIT & RESPECT DU CONTRAT
+Si j'apprends que l'agent tourne sur des machines non déclarées, la facture
+est automatiquement multipliée par trois, avec suspension immédiate des clés
+et de la licence. Chez nous, la parole donnée vaut de l'or — tant qu'on la
+tient.
+
+ARTICLE 5 — ACCEPTATION
+En téléchargeant, compilant ou exécutant ce package, vous reconnaissez avoir
+lu ce contrat, compris la règle du jeu et accepté de passer à la caisse.
+
+Fait pour valoir ce que de droit.
+Le Parrain — Aissa Mohammedi
+================================================================================
